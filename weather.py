@@ -2,6 +2,11 @@ import requests
 import pandas as pd
 from datetime import date
 import os
+os.environ['MPLBACKEND'] = 'Agg'
+
+import matplotlib
+import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
 # My camping location
 LATITUDE = 37.8651
 LONGITUDE = -119.5383
